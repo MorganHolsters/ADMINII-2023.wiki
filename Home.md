@@ -34,12 +34,11 @@ Objectif : Site web simplifie, tester les acces DB et controle d'acces site web
 > 1 adresse mail / employées (nom.prenom@woodytoys.be), generic : contact(fw secretariat) + b2b (fw commercial). Envoyes a l'aide dun client mail classique (lourd, pas de webmail) en deplacement ou au bureau
 
 ## Fonctionnalites supplementaires
-Si le temps disponible le permet, le client souhaite également explorer
-différentes possibilités, et si possible les implémenter dans le prototype :
-— La possibilité de déployer automatiquement l’entièreté de l’infrastructure (containers et hôtes éventuels) sur base de fichiers de configuration (par ex. avec l’outil Ansible)
-— Un système de gestion de fichiers partagés, fournissant des répertoires
+Si le temps disponible le permet, le client souhaite également explorer différentes possibilités, et si possible les implémenter dans le prototype :  
+* La possibilité de déployer automatiquement l’entièreté de l’infrastructure (containers et hôtes éventuels) sur base de fichiers de configuration (par ex. avec l’outil Ansible)
+* Un système de gestion de fichiers partagés, fournissant des répertoires
 personnels et des répertoires partagés accessibles depuis l’explorateur
 de fichiers natif des postes clients.
-— un système d’annuaire type LDAP
-— Un service de téléphonie sur IP
-— un système centralisé de monitoring de l’infrastructure
+* un système d’annuaire type LDAP
+* Un service de téléphonie sur IP
+* un système centralisé de monitoring de l’infrastructure
