@@ -3,7 +3,7 @@
 ## Schema
 ![Schema logique WoodyToys](https://user-images.githubusercontent.com/64076952/224288868-2209d93c-729c-49d2-b92a-2911bce38933.png)
 
-## Explication
+## Explication schema logique
 ### DMZ
 Une DMZ (zone démilitarisée) est une zone de sécurité située entre le réseau interne d'une organisation et Internet. Elle est conçue pour héberger les serveurs accessibles depuis l'extérieur, tels que les serveurs Web, les serveurs mail, les serveurs DNS externe, les serveurs FTP, etc.
 
@@ -61,3 +61,9 @@ Nous avons configuré le réseau 10.0.x.0/24 pour la Trusted Zone (X etant l'id 
 * Le VLAN 'accounting' est le : 5
 * Le VLAN 'warehouse' est le : 6
 * Le VLAN 'workshop' est le : 7
+
+# Schéma VPS
+![Schema VPS](https://user-images.githubusercontent.com/64076952/224387945-468d9488-d82e-4928-b289-6dc92cd38a69.png)
+
+## Explication schéma VPS
+le schéma représente comment les conteneurs Docker sont configurés sur le VPS (Virtual Private Server). Les Docker networks sont utilisés pour isoler les conteneurs dans différents réseaux. Chaque conteneur est connecté à un réseau pour simuler les postes utilisateurs. Ainsi, chaque conteneur peut interagir avec les autres conteneurs connectés au même réseau, mais ne peut pas communiquer avec ceux connectés à d'autres réseaux, sauf s'il est connecté à tous les réseaux pour permettre le routage. Cette configuration permet d'isoler les services et applications dans des environnements distincts pour une sécurité et une stabilité accrues. De plus, cette configuration facilite le déploiement de nouvelles applications ou mises à jour, car chaque application est isolée dans son propre conteneur. Enfin, cette architecture peut améliorer les performances et la flexibilité en permettant aux développeurs de tester et de déployer des applications sur différents environnements de manière isolée et sécurisée.
