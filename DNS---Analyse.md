@@ -40,6 +40,6 @@ Présentation des tâches à effectuer pour configurer le service.
 - [x] créé fichier de zone l1-1.ephec-ti.be
 - [x] Build l'image à partir du Dockerfile
 - [x] Run l'image avec les paramètres : `-d --name=SOAext --restart=always --publish 53:53/udp --publish 53:53/tcp --publish 127.0.0.1:953:953/tcp --volume /etc/bind --volume /var/cache/bind --volume /var/lib/bind --volume /var/log bind9:SOAext`
-- [x] Encoder les RR: `woody IN NS  ns.woody.ephec2022.fr.  
+- [x] Encoder les RR:  `woody IN NS  ns.woody.ephec2022.fr.  
 ns.woody.ephec2022.fr. IN A  37.19.9.121`
 - [x] Tester avec un dig
