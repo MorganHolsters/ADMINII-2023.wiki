@@ -34,12 +34,12 @@ Parmi les candidats identifiés plus haut, nous avons choisi d'utiliser BIND9 co
 
 Présentation des tâches à effectuer pour configurer le service.  
 
-- [x] installer Docker
-- [x] créé Dockerfile
-- [x] créé le fichier configuration named.conf
-- [x] créé fichier de zone l1-1.ephec-ti.be
-- [x] Build l'image à partir du Dockerfile
-- [x] Run l'image avec les paramètres : `-d --name=SOAext --restart=always --publish 53:53/udp --publish 53:53/tcp --publish 127.0.0.1:953:953/tcp --volume /etc/bind --volume /var/cache/bind --volume /var/lib/bind --volume /var/log bind9:SOAext`
-- [x] Encoder les RR:  `woody IN NS  ns.woody.ephec2022.fr.  
+- [ ] installer Docker
+- [ ] créé Dockerfile
+- [ ] créé le fichier configuration named.conf
+- [ ] créé fichier de woody.ephec2022.fr
+- [ ] Build l'image à partir du Dockerfile
+- [ ] Run l'image avec les paramètres : `-d --name=SOAext --restart=always --publish 53:53/udp --publish 53:53/tcp --publish 127.0.0.1:953:953/tcp --volume /etc/bind --volume /var/cache/bind --volume /var/lib/bind --volume /var/log bind9:SOAext`
+- [ ] Encoder les RR:  `woody IN NS  ns.woody.ephec2022.fr.  
 ns.woody.ephec2022.fr. IN A  37.19.9.121`
-- [x] Tester avec un dig
+- [ ] Tester avec un dig
