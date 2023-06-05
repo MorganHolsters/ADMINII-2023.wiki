@@ -1,7 +1,6 @@
 Responsable : HOLSTERS Morgan
 
 Statut de l'étape : 
-Validé
 
 ## Besoins techniques 
 
